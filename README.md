@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-![logo](https://github.com/gitSRVerma/gitSRVerma/blob/main/github%20banner.png)
+![logo]([https://github.com/gitSRVerma/gitSRVerma/blob/main/github%20banner.png](https://github.com/Ramverma06-bit/Ramverma06-bit/blob/main/github-banner.svg.svg))
 
 <h1 align="center">Hi 👋, I'm RAM PRASAD VERMA</h1>
 
